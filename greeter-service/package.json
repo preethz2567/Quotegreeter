@@ -1,0 +1,14 @@
+{
+  "name": "greeter-service",
+  "version": "1.0.0",
+  "description": "Calls quotes-service and returns a time-based greeting with a quote",
+  "main": "index.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2",
+    "axios": "^1.7.2"
+  }
+}

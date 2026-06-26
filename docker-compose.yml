@@ -1,0 +1,16 @@
+version: "3.9"
+
+services:
+  quotes-service:
+    build: ./quotes-service
+    ports:
+      - "5001:5001"
+
+  greeter-service:
+    build: ./greeter-service
+    ports:
+      - "3002:3000"
+    environment:
+      - QUOTES_SERVICE_URL=http://quotes-service:5001
+    depends_on:
+      - quotes-service
